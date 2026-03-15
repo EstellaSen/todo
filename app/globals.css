@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f4efe4;
+  --panel: rgba(255, 252, 247, 0.82);
+  --panel-strong: rgba(255, 252, 247, 0.94);
+  --foreground: #1b1a18;
+  --muted: #746b60;
+  --line: rgba(96, 83, 62, 0.16);
+  --accent: #c96a36;
+  --accent-strong: #9f4924;
+  --mint: #7ab58c;
+  --amber: #d8a33c;
+  --rose: #c95a68;
+  --shadow: 0 24px 60px rgba(76, 53, 24, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background:
+    radial-gradient(circle at top left, rgba(201, 106, 54, 0.18), transparent 30%),
+    radial-gradient(circle at top right, rgba(122, 181, 140, 0.15), transparent 30%),
+    linear-gradient(180deg, #fbf7f1 0%, #efe5d2 100%);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--foreground);
+  font-family: Georgia, "Times New Roman", serif;
+  background: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(201, 106, 54, 0.22);
+}
+
+.glass-card {
+  background: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(14px);
+}
+
+.page-shell {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 20% 15%, rgba(255, 255, 255, 0.55), transparent 25%),
+    linear-gradient(160deg, rgba(255, 255, 255, 0.35), transparent 60%);
+}
+
+.timeline-grid {
+  background-image:
+    linear-gradient(to bottom, rgba(96, 83, 62, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(96, 83, 62, 0.03) 1px, transparent 1px);
+  background-size:
+    100% 64px,
+    100% 32px;
+}
+
+.task-block::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  pointer-events: none;
+}
+
